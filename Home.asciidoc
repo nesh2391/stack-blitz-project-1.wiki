@@ -1,0 +1,13 @@
+Primary Page Of Project To Learn Online Editing Platform Basics.
+Components of OEP: 
+. Online Editor
+. Online Viewer
+This page should tell what to do next.
+Next: 
+Use references to create a custom button in NGX-QUILL. 
+References: 
+https://stackblitz.com/edit/angular6-quill-image-handler-example
+https://stackblitz.com/edit/angular-bvcvps?embed=1&file=src/app/app.component.ts
+https://stackblitz.com/edit/ngx-quill-example?file=src%2Fapp%2Fapp.component.html
+Quill Documentation: 
+https://quilljs.com/docs/modules/toolbar/#handlers
